@@ -39,6 +39,9 @@ overrides:
   zod: ^4.6.7
 
 patchedDependencies:
+  node-pty@1.1.0:
+    hash: 35346c7b81624a64e2351c0aad722cb724175fca0ff45d144ad5479cc278d42b
+    path: patches/node-pty@1.1.0.patch
   ssh2@1.17.0:
     hash: 7d283671fb93073e2c74fd830fad75df3bf657ded2f1262061f5f94e6e3693ed
     path: patches/ssh2@1.17.0.patch
@@ -136,7 +139,7 @@ importers:
         version: 0.1.1
       node-pty:
         specifier: 1.1.0
-        version: 1.1.0
+        version: 1.1.0(patch_hash=35346c7b81624a64e2351c0aad722cb724175fca0ff45d144ad5479cc278d42b)
       pidusage:
         specifier: ^4.0.1
         version: 4.0.1
@@ -365,7 +368,7 @@ importers:
         version: 13.2.0
       node-pty:
         specifier: 1.1.0
-        version: 1.1.0
+        version: 1.1.0(patch_hash=35346c7b81624a64e2351c0aad722cb724175fca0ff45d144ad5479cc278d42b)
       pyright:
         specifier: 1.1.414
         version: 1.1.414
@@ -602,7 +605,7 @@ importers:
         version: 4.11.0
       node-pty:
         specifier: 1.1.0
-        version: 1.1.0
+        version: 1.1.0(patch_hash=35346c7b81624a64e2351c0aad722cb724175fca0ff45d144ad5479cc278d42b)
       tsdown:
         specifier: ^0.22.2
         version: 0.22.2(@typescript/native-preview@7.0.0-dev.20260609.1)(oxc-resolver@11.21.2)(tsx@4.22.4)(typescript@6.0.3)
@@ -13774,7 +13777,7 @@ snapshots:
 
   node-int64@0.4.0: {}
 
-  node-pty@1.1.0:
+  node-pty@1.1.0(patch_hash=35346c7b81624a64e2351c0aad722cb724175fca0ff45d144ad5479cc278d42b):
     dependencies:
       node-addon-api: 7.1.1
 

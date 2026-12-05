@@ -298,6 +298,7 @@ class World {
           sessionId: `session-${runId}`,
         }));
       },
+      stop: () => Promise.resolve(ok(undefined)),
     };
     const logger: Logger = {
       ...noopLogger,
